@@ -245,6 +245,7 @@ footer p{margin:0;color:var(--muted)}
         <p class="lede" data-fr="Ingénieur en Mécanique &amp;amp; Énergétique de l’INSA Hauts-de-France, spécialisé en &lt;strong&gt;CFD et thermal management&lt;/strong&gt;. Je construis, calibre et valide des modèles de simulation à partir de données expérimentales, des boucles de refroidissement de batteries à l’aérodynamique de voitures de course. Mon objectif à long terme : l’aérodynamique en sport automobile.">Mechanical &amp; Energy engineer from INSA Hauts-de-France, specialised in <strong>CFD and thermal management</strong>. I build, calibrate and validate simulation models against experimental data, from battery cooling loops to race-car aerodynamics. My long-term goal is motorsport aerodynamics.</p>
         <div class="contact-row">
           <a class="btn primary" href="https://www.linkedin.com/in/morgan-soupama" target="_blank" rel="noopener" data-fr="Profil LinkedIn">LinkedIn profile</a>
+          <a class="btn" href="CV_Morgan_Soupama_Dec_2026.pdf" target="_blank" rel="noopener" data-fr="CV">CV</a>
           <button class="btn" type="button" id="copy-mail" data-mail="morgan.soupama@gmail.com"><span class="mail">morgan.soupama@gmail.com</span></button>
         </div>
         <div class="copied" id="copied-1" aria-live="polite"></div>
@@ -265,7 +266,7 @@ footer p{margin:0;color:var(--muted)}
       <div><h3 data-fr="Logiciels CFD">CFD software</h3><p>Simcenter STAR-CCM+, Ansys Fluent, OpenFOAM</p></div>
       <div><h3 data-fr="Méthodes">Methods</h3><p data-fr="Maillage, modélisation RANS de la turbulence, transferts thermiques conjugués, multiphasique (VOF, lagrangien), maillages overset">Meshing, RANS turbulence modelling, conjugate heat transfer, multiphase (VOF, Lagrangian), overset meshes</p></div>
       <div><h3 data-fr="CAO">CAD</h3><p>CATIA V5, SolidWorks, Fusion 360</p></div>
-      <div><h3 data-fr="Programmation">Programming</h3><p data-fr="Python, MATLAB, analyse de données et post-traitement">Python, MATLAB, data analysis and post-processing</p></div>
+      <div><h3 data-fr="Programmation">Programming</h3><p data-fr="Python, MATLAB, Simulink, analyse de données et post-traitement">Python, MATLAB, Simulink, data analysis and post-processing</p></div>
     </div>
   </div>
 </header>
@@ -274,7 +275,7 @@ footer p{margin:0;color:var(--muted)}
 <!-- PROJECT INDEX -->
 <section class="block" id="projects">
   <div class="wrap">
-    <div class="sec-head"><div class="bar"></div><h2 data-fr="Sommaire des projets">All projects</h2><p data-fr="Douze projets dans quatre domaines. Cliquez sur un projet pour y accéder directement.">Twelve projects in four areas. Select one to jump straight to it.</p></div>
+    <div class="sec-head"><div class="bar"></div><h2 data-fr="Sommaire des projets">All projects</h2><p data-fr="Treize projets dans quatre domaines. Cliquez sur un projet pour y accéder directement.">Thirteen projects in four areas. Select one to jump straight to it.</p></div>
     <div class="toc">
       <div class="toc-group">
         <h3 data-fr="Expérience en entreprise et en recherche">Industry &amp; research experience</h3>
@@ -282,7 +283,8 @@ footer p{margin:0;color:var(--muted)}
         <a class="toc-item" href="#p-egis"><span class="t" data-fr="Réhabilitation d’un réseau RIA">Fire hose reel network rehabilitation</span><span class="d" data-fr="Stage, Egis · dimensionnement hydraulique">Internship, Egis · hydraulic sizing</span><span class="y">2024</span></a>
       </div>
       <div class="toc-group">
-        <h3 data-fr="Aérodynamique &amp;amp; CFD">Aerodynamics &amp; CFD</h3>
+        <h3 data-fr="Aérodynamique, CFD &amp;amp; temps au tour">Aerodynamics, CFD &amp; lap time</h3>
+        <a class="toc-item" href="#p-laptime"><span class="t" data-fr="Aérodynamique et temps au tour sur circuits de F1">Aerodynamics and lap time on F1 circuits</span><span class="d" data-fr="Projet personnel · MATLAB, Simulink, Python">Personal project · MATLAB, Simulink, Python</span><span class="y" data-fr="Nouveau">New</span></a>
         <a class="toc-item" href="#p-arpex"><span class="t" data-fr="ARPEX, concept-car électrique de course">ARPEX electric racing concept car</span><span class="d" data-fr="Chef de projet · aérodynamique externe">Project lead · external aerodynamics</span><span class="y">2025–26</span></a>
         <a class="toc-item" href="#p-nascar"><span class="t" data-fr="Aspiration en NASCAR, maillage overset">NASCAR drafting, overset mesh</span><span class="d" data-fr="Maillage mobile · interaction entre véhicules">Moving mesh · vehicle interaction</span><span class="y">2025</span></a>
         <a class="toc-item" href="#p-novares"><span class="t" data-fr="Jet d’huile pour moteurs électriques">Oil-jet cooling for e-motors</span><span class="d" data-fr="Cas industriel, Novares · VOF, lagrangien">Industrial case, Novares · VOF, Lagrangian</span><span class="y">2025</span></a>
@@ -363,7 +365,52 @@ footer p{margin:0;color:var(--muted)}
 <!-- AERO & CFD -->
 <section class="block" id="aero">
   <div class="wrap">
-    <div class="sec-head"><div class="bar"></div><h2 data-fr="Projets aérodynamique &amp;amp; CFD">Aerodynamics &amp; CFD projects</h2><p data-fr="Études de cas académiques et industrielles à l’INSA Hauts-de-France, toutes réalisées sous STAR-CCM+ sauf mention contraire.">Academic and industrial case studies at INSA Hauts-de-France, all run in STAR-CCM+ unless noted.</p></div>
+    <div class="sec-head"><div class="bar"></div><h2 data-fr="Projets aérodynamique, CFD &amp;amp; temps au tour">Aerodynamics, CFD &amp; lap time projects</h2><p data-fr="Projets académiques, industriels et personnels. Les études CFD ont été réalisées sous STAR-CCM+ sauf mention contraire.">Academic, industrial and personal projects. CFD studies were run in STAR-CCM+ unless noted.</p></div>
+
+    <article class="run" id="p-laptime">
+      <div class="body">
+        <div class="meta"><span data-fr="Projet personnel">Personal project</span><span>MATLAB &amp; Simulink</span><span data-fr="Contrôle indépendant en Python">Independent Python cross-check</span></div>
+        <h3 data-fr="Aérodynamique et temps au tour : de la carte aéro aux sensibilités sur circuits de F1">Aerodynamics and Lap Time: from the Aero Map to Sensitivities on F1 Circuits</h3>
+        <p class="sub" data-fr="Ce que vaut un point de traînée, d’appui ou de balance aéro en temps au tour">What a point of drag, downforce or aero balance is worth in lap time</p>
+        <p data-fr="Que vaut, en temps au tour, un point de traînée, un point d’appui ou un point de balance aéro, et comment cela change-t-il d’un circuit de F1 à l’autre ? Pour y répondre, j’ai enchaîné quatre modèles, d’une carte aéro paramétrée jusqu’aux sensibilités sur 34 tracés réels de F1.">What is one point of drag, one point of downforce or one point of aero balance worth in lap time, and how does that change from one F1 circuit to another? To answer, I chained four models, from a parametrised aero map to sensitivities on 34 real F1 layouts.</p>
+        <div class="label" data-fr="Démarche">Method</div>
+        <ul class="pts">
+          <li data-fr="&lt;strong&gt;Carte aéro.&lt;/strong&gt; Cd, Cl et balance aéro en fonction de la garde au sol et du tangage (81 essais synthétiques, interpolation bilinéaire bornée), intégrés dans un modèle Simulink. La plateforme aéro (garde au sol et tangage sous l’appui) est résolue, et la voiture descend de 55 à 25 mm."><strong>Aero map.</strong> Cd, Cl and aero balance as functions of ride height and pitch (81 synthetic runs, bounded bilinear interpolation), built into a Simulink model. The aero platform (ride height and pitch under downforce) is solved, and the car settles from 55 to 25 mm.</li>
+          <li data-fr="&lt;strong&gt;Simulateur de temps au tour.&lt;/strong&gt; Modèle point-masse quasi statique : vitesse limite en virage, passes d’accélération et de freinage, cercle d’adhérence et pneu sensible à la charge. Premier tour : 60,881 s sur un circuit d’essai, où l’appui vaut 5,6 s."><strong>Lap time simulator.</strong> Quasi-steady-state point-mass model: cornering speed limit, acceleration and braking passes, friction circle and a load-sensitive tyre. First lap: 60.881 s on a test circuit, where downforce is worth 5.6 s.</li>
+          <li data-fr="&lt;strong&gt;Enveloppe ggV.&lt;/strong&gt; La voiture est décrite par une table de 5 colonnes lue par un solveur rapide, qui retrouve le simulateur à 0,001 s près. Elle donne les écarts de temps entre réglages (un réglage basse traînée perd 0,69 s, dont 0,37 s en virage) et les passages de rapport optimaux."><strong>ggV envelope.</strong> The car is described by a 5-column table read by a fast solver that matches the simulator to within 0.001 s. It gives lap-time deltas between set-ups (a low-drag set-up loses 0.69 s, 0.37 s of it in corners) and optimal gear-shift points.</li>
+          <li data-fr="&lt;strong&gt;34 tracés réels de F1 (2011 à 2026).&lt;/strong&gt; Reconstruits à partir de 3 sources publiques (TUM racetrack database, f1-circuits, MultiViewer) avec une trajectoire de courbure minimale (optimisation quadratique, OSQP) et la vraie ligne de départ. Une voiture à deux essieux rend compte de la balance, et les sensibilités sont obtenues par différences centrées."><strong>34 real F1 layouts (2011 to 2026).</strong> Rebuilt from 3 public sources (TUM racetrack database, f1-circuits, MultiViewer) with a minimum-curvature racing line (quadratic programming, OSQP) and the true start line. A two-axle car captures balance, and sensitivities come from central differences.</li>
+        </ul>
+        <div class="label" data-fr="Résultats clés">Key results</div>
+        <ul class="pts">
+          <li data-fr="Monza : +1 point de traînée coûte +105,6 ms et +1 point d’appui fait gagner 19,7 ms, donc un point de traînée vaut 5,4 points d’appui.">Monza: +1 point of drag costs +105.6 ms and +1 point of downforce gains 19.7 ms, so one point of drag is worth 5.4 points of downforce.</li>
+          <li data-fr="Budapest : +33,2 ms et −28,9 ms, donc un point de traînée vaut 1,15 point d’appui.">Budapest: +33.2 ms and −28.9 ms, so one point of drag is worth 1.15 points of downforce.</li>
+          <li data-fr="Sur les 34 tracés, ce taux va de 1,09 (Zandvoort) à 5,36 (Monza), alors qu’un point de balance vaut environ 3 points d’appui partout.">Across the 34 layouts, this exchange rate ranges from 1.09 (Zandvoort) to 5.36 (Monza), while one point of balance is worth about 3 points of downforce everywhere.</li>
+          <li data-fr="La balance du réglage étudié, 3 points trop en arrière, coûte 0,19 s à Monza et 0,28 s à Budapest.">The balance of the studied set-up, 3 points too far rearward, costs 0.19 s at Monza and 0.28 s at Budapest.</li>
+          <li data-fr="Contrôle de vraisemblance : la voiture (800 kg, environ 290 kW) boucle Monza en 100,9 s, à 3 % de la pole de F3 2024.">Sanity check: the car (800 kg, about 290 kW) laps Monza in 100.9 s, within 3 % of the 2024 F3 pole.</li>
+          <li data-fr="Chaque résultat MATLAB est vérifié par des tests automatiques et par un recalcul indépendant en Python.">Every MATLAB result is checked by automated tests and by an independent recalculation in Python.</li>
+        </ul>
+        <div class="readout r4">
+          <div><b data-fr="+105,6 ms">+105.6 ms</b><span data-fr="par point de traînée à Monza">per point of drag at Monza</span></div>
+          <div><b data-fr="−19,7 ms">−19.7 ms</b><span data-fr="par point d’appui à Monza">per point of downforce at Monza</span></div>
+          <div><b data-fr="1,09 à 5,36">1.09 to 5.36</b><span data-fr="taux traînée/appui sur 34 tracés">drag-to-downforce exchange rate over 34 layouts</span></div>
+          <div><b data-fr="100,9 s">100.9 s</b><span data-fr="tour de Monza, à 3 % de la pole F3 2024">Monza lap, within 3 % of the 2024 F3 pole</span></div>
+        </div>
+        <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>Stateflow</li><li data-fr="Simulation de temps au tour">Lap time simulation</li><li data-fr="Dynamique du véhicule">Vehicle dynamics</li><li data-fr="Aérodynamique">Aerodynamics</li><li data-fr="Optimisation numérique">Numerical optimisation</li><li>Python</li></ul>
+        <div class="note" data-fr="La carte aéro est synthétique (ni CFD ni soufflerie). L’intérêt du projet est la méthode, de la carte aéro aux sensibilités en temps au tour.">The aero map is synthetic (no CFD or wind-tunnel data). The value of the project is the method, from the aero map to lap-time sensitivities.</div>
+        <div class="docs">
+          <a class="doc" href="https://github.com/morgan-soupama/aero-lap-time-sensitivities/blob/main/docs/Report_Project_A_EN.pdf" data-href-en="https://github.com/morgan-soupama/aero-lap-time-sensitivities/blob/main/docs/Report_Project_A_EN.pdf" data-href-fr="https://github.com/morgan-soupama/aero-lap-time-sensitivities/blob/main/docs/Rapport_Projet_A_FR.pdf" target="_blank" rel="noopener" data-fr="&lt;span class=&quot;ext&quot;&gt;PDF&lt;/span&gt;Rapport complet &lt;small&gt;FR&lt;/small&gt;"><span class="ext">PDF</span>Full report <small>EN</small></a>
+          <a class="doc" href="https://github.com/morgan-soupama/aero-lap-time-sensitivities" target="_blank" rel="noopener" data-fr="&lt;span class=&quot;ext&quot;&gt;CODE&lt;/span&gt;Code sur GitHub"><span class="ext">CODE</span>Code on GitHub</a>
+        </div>
+      </div>
+      <div class="media">
+        <figure><img src="laptime-sens-map.webp" alt="Scatter plot of the lap-time cost of one point of drag against the gain of one point of downforce for the 34 F1 layouts, coloured by continent, with constant-ratio lines" data-fr-alt="Nuage de points du coût en temps d’un point de traînée contre le gain d’un point d’appui pour les 34 tracés de F1, coloré par continent, avec des droites de rapport constant" loading="lazy" width="1400" height="871"><figcaption data-fr="Coût d’un point de traînée contre gain d’un point d’appui sur les 34 tracés de F1.">Cost of one point of drag against the gain of one point of downforce on the 34 F1 layouts.</figcaption></figure>
+        <div class="pair">
+          <figure><img src="laptime-aero-map.webp" alt="Four contour maps of downforce coefficient, drag coefficient, lift-to-drag ratio and aero balance against ride height and pitch" data-fr-alt="Quatre cartes de contours du coefficient d’appui, du coefficient de traînée, de la finesse et de la balance aéro en fonction de la garde au sol et du tangage" loading="lazy" width="1400" height="957"><figcaption data-fr="Carte aéro : Cl, Cd, L/D et balance en fonction de la garde au sol et du tangage.">Aero map: Cl, Cd, L/D and balance against ride height and pitch.</figcaption></figure>
+          <figure><img src="laptime-ggv.webp" alt="3D ggV envelope of the car: longitudinal and lateral acceleration limits against speed, with lap data points in white" data-fr-alt="Enveloppe ggV 3D de la voiture : limites d’accélération longitudinale et latérale en fonction de la vitesse, avec les points d’un tour en blanc" loading="lazy" width="1400" height="1025"><figcaption data-fr="Enveloppe ggV de la voiture.">ggV envelope of the car.</figcaption></figure>
+        </div>
+        <figure><img src="laptime-layouts.webp" alt="Grid of the 34 F1 circuit outlines, each with its start line marked by a red dot" data-fr-alt="Grille des 34 contours de circuits de F1, chacun avec sa ligne de départ marquée d’un point rouge" loading="lazy" width="1355" height="1400"><figcaption data-fr="Les 34 tracés de F1 de 2011 à 2026, ligne de départ en rouge.">The 34 F1 layouts of 2011 to 2026, with the start line in red.</figcaption></figure>
+      </div>
+    </article>
 
     <article class="run" id="p-arpex">
       <div class="body">
