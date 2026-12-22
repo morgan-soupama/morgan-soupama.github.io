@@ -275,7 +275,7 @@ footer p{margin:0;color:var(--muted)}
 <!-- PROJECT INDEX -->
 <section class="block" id="projects">
   <div class="wrap">
-    <div class="sec-head"><div class="bar"></div><h2 data-fr="Sommaire des projets">All projects</h2><p data-fr="Treize projets dans quatre domaines. Cliquez sur un projet pour y accéder directement.">Thirteen projects in four areas. Select one to jump straight to it.</p></div>
+    <div class="sec-head"><div class="bar"></div><h2 data-fr="Sommaire des projets">All projects</h2><p data-fr="Quatorze projets dans quatre domaines. Cliquez sur un projet pour y accéder directement.">Fourteen projects in four areas. Select one to jump straight to it.</p></div>
     <div class="toc">
       <div class="toc-group">
         <h3 data-fr="Expérience en entreprise et en recherche">Industry &amp; research experience</h3>
@@ -284,7 +284,8 @@ footer p{margin:0;color:var(--muted)}
       </div>
       <div class="toc-group">
         <h3 data-fr="Aérodynamique, CFD &amp;amp; temps au tour">Aerodynamics, CFD &amp; lap time</h3>
-        <a class="toc-item" href="#p-laptime"><span class="t" data-fr="Aérodynamique et temps au tour sur circuits de F1">Aerodynamics and lap time on F1 circuits</span><span class="d" data-fr="Projet personnel · MATLAB, Simulink, Python">Personal project · MATLAB, Simulink, Python</span><span class="y" data-fr="Nouveau">New</span></a>
+        <a class="toc-item" href="#p-cooling"><span class="t" data-fr="Refroidissement liquide d’un module de batterie">Liquid cooling of a battery module</span><span class="d" data-fr="Projet personnel · Simscape, OpenFOAM, plaque froide 3D">Personal project · Simscape, OpenFOAM, 3D cold plate</span><span class="y" data-fr="Nouveau">New</span></a>
+        <a class="toc-item" href="#p-laptime"><span class="t" data-fr="Aérodynamique et temps au tour sur circuits de F1">Aerodynamics and lap time on F1 circuits</span><span class="d" data-fr="Projet personnel · MATLAB, Simulink, Python">Personal project · MATLAB, Simulink, Python</span><span class="y">2026</span></a>
         <a class="toc-item" href="#p-arpex"><span class="t" data-fr="ARPEX, concept-car électrique de course">ARPEX electric racing concept car</span><span class="d" data-fr="Chef de projet · aérodynamique externe">Project lead · external aerodynamics</span><span class="y">2025–26</span></a>
         <a class="toc-item" href="#p-nascar"><span class="t" data-fr="Aspiration en NASCAR, maillage overset">NASCAR drafting, overset mesh</span><span class="d" data-fr="Maillage mobile · interaction entre véhicules">Moving mesh · vehicle interaction</span><span class="y">2025</span></a>
         <a class="toc-item" href="#p-novares"><span class="t" data-fr="Jet d’huile pour moteurs électriques">Oil-jet cooling for e-motors</span><span class="d" data-fr="Cas industriel, Novares · VOF, lagrangien">Industrial case, Novares · VOF, Lagrangian</span><span class="y">2025</span></a>
@@ -366,6 +367,51 @@ footer p{margin:0;color:var(--muted)}
 <section class="block" id="aero">
   <div class="wrap">
     <div class="sec-head"><div class="bar"></div><h2 data-fr="Projets aérodynamique, CFD &amp;amp; temps au tour">Aerodynamics, CFD &amp; lap time projects</h2><p data-fr="Projets académiques, industriels et personnels. Les études CFD ont été réalisées sous STAR-CCM+ sauf mention contraire.">Academic, industrial and personal projects. CFD studies were run in STAR-CCM+ unless noted.</p></div>
+
+    <article class="run" id="p-cooling">
+      <div class="body">
+        <div class="meta"><span data-fr="Projet personnel">Personal project</span><span>MATLAB, Simulink &amp; Simscape</span><span data-fr="Validation CFD sous OpenFOAM">CFD validation in OpenFOAM</span></div>
+        <h3 data-fr="Refroidissement liquide d’un module de batterie : boucle Simscape et validation CFD">Liquid Cooling of a Battery Module: Simscape Loop and CFD Validation</h3>
+        <p class="sub" data-fr="Combien de degrés rapporte chaque watt, et quel levier vaut le plus">How many degrees each watt buys, and which lever is worth the most</p>
+        <p data-fr="Un module de 12 kg dissipe 400 W sur une plaque froide en aluminium ; l’eau emporte la chaleur vers un radiateur refroidi par air. J’ai construit la boucle sous Simscape, étape par étape avec un test automatique à chacune, puis vérifié ses corrélations par CFD, jusqu’à un modèle 3D couplé de l’eau et de l’aluminium de la plaque.">A 12 kg module dissipates 400 W on an aluminium cold plate; water carries the heat to an air-cooled radiator. I built the loop in Simscape, step by step with an automated test at each one, then checked its correlations by CFD, up to a coupled 3D model of the water and the aluminium of the plate.</p>
+        <div class="label" data-fr="Démarche">Method</div>
+        <ul class="pts">
+          <li data-fr="&lt;strong&gt;Boucle Simscape.&lt;/strong&gt; Module, plaque froide, durites, radiateur et air ambiant dans les domaines thermique et Thermal Liquid. Bilan d’énergie fermé (403,4 W rejetés pour 403,7 W reçus), balayage de 0,5 à 16 L/min et gain marginal en °C par watt électrique."><strong>Simscape loop.</strong> Module, cold plate, hoses, radiator and ambient air in the thermal and Thermal Liquid domains. Closed energy balance (403.4 W rejected for 403.7 W received), sweep from 0.5 to 16 L/min and marginal gain in °C per electric watt.</li>
+          <li data-fr="&lt;strong&gt;CFD du canal (OpenFOAM).&lt;/strong&gt; Canal axisymétrique, k-ω SST à paroi résolue (y+ &amp;lt; 1), étude de maillage GCI. Le Nusselt de la CFD est réinjecté dans la boucle."><strong>Channel CFD (OpenFOAM).</strong> Axisymmetric channel, wall-resolved k-ω SST (y+ &lt; 1), GCI mesh study. The CFD Nusselt number is fed back into the loop.</li>
+          <li data-fr="&lt;strong&gt;Plaque froide 3D.&lt;/strong&gt; Transferts conjugués eau et aluminium, serpentin à 8 passes, 3,07 millions de mailles hexaédriques. Diagnostic de convergence par moniteurs, URANS derrière les coudes, GCI formel sur trois maillages complets."><strong>3D cold plate.</strong> Conjugate heat transfer between water and aluminium, 8-pass serpentine, 3.07 million hexahedral cells. Convergence diagnosed with monitors, URANS behind the bends, formal GCI on three full meshes.</li>
+          <li data-fr="&lt;strong&gt;Retour dans la boucle.&lt;/strong&gt; Cinq débits 3D donnent une table qui remplace le modèle de plaque à un nœud ; s’y ajoutent le matériau d’interface, une pompe 12 V réaliste, une variante de plaque et des cycles transitoires."><strong>Back into the loop.</strong> Five 3D flow rates give a table that replaces the one-node plate model; added on top: the interface material, a realistic 12 V pump, a plate variant and transient duty cycles.</li>
+        </ul>
+        <div class="label" data-fr="Résultats clés">Key results</div>
+        <ul class="pts">
+          <li data-fr="Le contact cellules/plaque (8 K) et l’air du radiateur (5,4 K) dominent ; le canal ne pèse que 0,6 K. Un tampon thermique courant de 1 mm à 3 W/(m.K) fait gagner 4,6 K sans consommer un watt.">The cell-to-plate contact (8 K) and the radiator air side (5.4 K) dominate; the channel accounts for only 0.6 K. A common 1 mm thermal pad at 3 W/(m.K) gains 4.6 K without using a single watt.</li>
+          <li data-fr="Le gain marginal de la pompe chute de 1570 °C/W à 0,05 °C/W au-delà de 8 L/min.">The marginal gain of the pump drops from 1570 °C/W to 0.05 °C/W beyond 8 L/min.</li>
+          <li data-fr="La face de la batterie n’est pas isotherme : 2,1 K d’écart à 4 L/min, 3,7 K à 2 L/min. Garder les cellules les plus chaudes sous 42 °C demande 3,3 L/min au lieu de 2,2.">The battery face is not isothermal: a 2.1 K spread at 4 L/min, 3.7 K at 2 L/min. Keeping the hottest cells below 42 °C needs 3.3 L/min instead of 2.2.</li>
+          <li data-fr="Incertitude du calcul 3D : GCI de 1,4 % sur la perte de charge et de 0 % sur la température moyenne ; l’instationnaire ajoute 2,6 % de perte de charge à 4 L/min.">Uncertainty of the 3D calculation: GCI of 1.4 % on the pressure drop and 0 % on the mean temperature; unsteadiness adds 2.6 % of pressure drop at 4 L/min.</li>
+          <li data-fr="Décaler les canaux de 6 mm vers la sortie abaisse le point chaud de 0,6 K, pour la même perte de charge.">Shifting the channels 6 mm towards the outlet lowers the hot spot by 0.6 K, for the same pressure drop.</li>
+          <li data-fr="Douze scripts de test, chacun comparé à un calcul à la main, et un bilan d’énergie fermé à chaque étape.">Twelve test scripts, each checked against a hand calculation, and a closed energy balance at every step.</li>
+        </ul>
+        <div class="readout r4">
+          <div><b data-fr="4,6 K">4.6 K</b><span data-fr="gagnés par le matériau d’interface, pour 0 W">gained by the interface material, for 0 W</span></div>
+          <div><b data-fr="0,05 °C/W">0.05 °C/W</b><span data-fr="gain de la pompe au-delà de 8 L/min">pump gain beyond 8 L/min</span></div>
+          <div><b data-fr="3,7 K">3.7 K</b><span data-fr="écart sur la face de la batterie à 2 L/min">spread over the battery face at 2 L/min</span></div>
+          <div><b data-fr="3,07 M">3.07 M</b><span data-fr="mailles du calcul 3D, GCI 1,4 %">cells in the 3D model, GCI 1.4 %</span></div>
+        </div>
+        <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>Simscape</li><li>OpenFOAM</li><li data-fr="Transferts thermiques conjugués">Conjugate heat transfer</li><li data-fr="Thermal management de batteries">Battery thermal management</li><li>URANS</li><li>Python</li></ul>
+        <div class="note" data-fr="Les données du module, du radiateur, de la pompe et du matériau d’interface sont des ordres de grandeur génériques et publics, sans mesure. L’intérêt du projet est la méthode et la vérification de chaque modèle.">Module, radiator, pump and interface material data are generic public orders of magnitude, with no measurements. The value of the project is the method and the verification of every model.</div>
+        <div class="docs">
+          <a class="doc" href="https://github.com/morgan-soupama/battery-cooling-loop-cfd/blob/main/docs/Report_Project_B_EN.pdf" data-href-en="https://github.com/morgan-soupama/battery-cooling-loop-cfd/blob/main/docs/Report_Project_B_EN.pdf" data-href-fr="https://github.com/morgan-soupama/battery-cooling-loop-cfd/blob/main/docs/Rapport_Projet_B_FR.pdf" target="_blank" rel="noopener" data-fr="&lt;span class=&quot;ext&quot;&gt;PDF&lt;/span&gt;Rapport complet &lt;small&gt;FR&lt;/small&gt;"><span class="ext">PDF</span>Full report <small>EN</small></a>
+          <a class="doc" href="https://github.com/morgan-soupama/battery-cooling-loop-cfd" target="_blank" rel="noopener" data-fr="&lt;span class=&quot;ext&quot;&gt;CODE&lt;/span&gt;Code sur GitHub"><span class="ext">CODE</span>Code on GitHub</a>
+        </div>
+      </div>
+      <div class="media">
+        <figure><img src="cooling-velocity.webp" alt="Coolant velocity at mid-height of the eight-pass serpentine cold plate at 4 L/min, with separation zones after each U-bend" data-fr-alt="Vitesse de l’eau à mi-hauteur de la plaque froide à serpentin de huit passes à 4 L/min, avec les zones décollées après chaque coude" loading="lazy" width="984" height="509"><figcaption data-fr="Vitesse de l’eau dans la plaque froide 3D à 4 L/min, OpenFOAM.">Coolant velocity in the 3D cold plate at 4 L/min, OpenFOAM.</figcaption></figure>
+        <div class="pair">
+          <figure><img src="cooling-face.webp" alt="Temperature map of the battery face of the cold plate at 4 L/min, warmest along the outlet-side edge" data-fr-alt="Carte de température de la face de la batterie à 4 L/min, plus chaude le long du bord côté sortie" loading="lazy" width="964" height="525"><figcaption data-fr="Face de la batterie à 4 L/min : 2,1 K d’écart.">Battery face at 4 L/min: a 2.1 K spread.</figcaption></figure>
+          <figure><img src="cooling-bend.webp" alt="Velocity magnitude and direction vectors in the first U-bend, showing the separation behind the rib tip" data-fr-alt="Vitesse et vecteurs de direction dans le premier coude, avec le décollement derrière le bout de la nervure" loading="lazy" width="1365" height="828"><figcaption data-fr="Premier coude : décollement derrière le bout de la nervure.">First U-bend: separation behind the rib tip.</figcaption></figure>
+        </div>
+        <figure><img src="cooling-module-flow.webp" alt="Module mean temperature and hottest-cell temperature versus pump flow rate, with the one-node plate model and the 3D plate table, and limits at 40, 42 and 45 °C" data-fr-alt="Température moyenne du module et des cellules les plus chaudes selon le débit de pompe, avec le modèle de plaque à un nœud et la table 3D, et les limites à 40, 42 et 45 °C" loading="lazy" width="1400" height="840"><figcaption data-fr="Module et cellules les plus chaudes selon le débit, avec la table de la plaque 3D.">Module and hottest cells versus flow rate, with the 3D cold plate table.</figcaption></figure>
+      </div>
+    </article>
 
     <article class="run" id="p-laptime">
       <div class="body">
